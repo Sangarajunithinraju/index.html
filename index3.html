@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Products</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #eeeeee;
+            margin: 0;
+            padding: 0;
+            text-align:center;
+        }
+        h2{
+            text-align: center;
+            color:darkblue;
+            margin-top: 50px;
+            
+        }
+        .container {
+             margin: 50px auto;
+             display: flex;
+             flex-wrap: wrap;
+             justify-content: center;
+             gap: 20px;
+        }
+        .product {
+            background-color: white;
+            border: 1px solid #ddd;
+            border-radius: 10px;
+            width: 220px;
+            margin-bottom: 20px;
+            padding: 15px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            text-align: center;
+            position: relative;
+        }
+        .offer {
+            background-color: red;
+            color: white;
+            padding: 5px 10px;
+            position: absolute;
+            top: 10px;
+            left: 10px;
+            border-radius: 3px;
+        }
+        .price {
+            font-weight: bold;
+            font-size: 20px;
+            color: green;
+        }
+        button {
+            background-color:navy;
+            color: white;
+            padding: 10px 20px;
+            border-radius: 5px;
+            border: none;
+            cursor: pointer;
+        }
+    </style>    
+</head>
+<body>
+    <h1>My Products</h1>
+    <div class="container">
+        <div class="product">
+            <span class="offer">sale</span>
+            <h2>Headphones</h2>
+            <p>Good sound quality</p>
+            <p class="price"><span class="currency">$</span><span class="amount">99.99</span></p>
+            <button>Buy Now</button>
+        </div>
+        <div class="product">
+            <span class="offer">sale</span>
+            <h2>Smartwatch</h2>
+            <p>stylish watch with smart features</p>
+            <p class="price"><span class="currency">$</span><span class="amount">1499</span></p>
+            <button>Buy Now</button>
+        </div>
+        <div class="product">
+            <span class="offer">sale</span>
+            <h2>shoes</h2>
+            <p>Comfortable and stylish shoes</p>
+            <p class="price"><span class="currency">$</span><span class="amount">1999</span></p>
+            <button>Buy Now</button>
+        </div>
+    </div>
+</body>
+</html>
